@@ -1,0 +1,23 @@
+# Local ROS data, reconstructions and capture logs
+*.bag
+*.bag.active
+*.pcd
+*.ply
+*.npy
+*.npz
+*.log
+fastlio_maps/**/*.csv
+fastlio_maps/**/*.jpg
+fastlio_maps/**/rebuild_report.json
+fastlio_maps/**/transform.json
+
+# Local-only files
+__pycache__/
+*.py[cod]
+.DS_Store
+*.bak
+*.bak-*
+.env
+.env.*
+*.pem
+*.key
