@@ -1,0 +1,6 @@
+<launch>
+<include file="$(find p450_experiment)/launch_mid360/mapping_mid360_verified.launch">
+<arg name="start_driver" value="false"/>
+</include>
+<rosparam param="mapping/extrinsic_R">[0.984807753, 0.0, -0.173648178, 0.0, 1.0, 0.0, 0.173648178, 0.0, 0.984807753]</rosparam>
+</launch>

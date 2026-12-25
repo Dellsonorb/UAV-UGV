@@ -1,0 +1,18 @@
+#mapping and share map
+##持续采集，手动停止
+cd ~/UAV-UGV
+bash capture_rgb_lio.sh
+出现 RECORDING (continuous) 后开始采集，按 Ctrl+C 停止并保存。
+
+##定时采集
+cd ~/UAV-UGV
+bash capture_rgb_lio.sh 120
+
+##数据保存
+~/UAV-UGV/fastlio_maps/
+└── rgb_20261225_124553_QOyQbu/
+    ├── fastlio.bag
+    ├── capture.launch
+    ├── launch.log
+    └── record.log
+
